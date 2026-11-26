@@ -1,0 +1,327 @@
+:root {
+    color-scheme: light;
+    --club-black: #111827;
+    --club-charcoal: #1f2937;
+    --club-slate: #374151;
+    --club-gray: #6b7280;
+    --club-border: #d1d5db;
+    --club-light: #e5e7eb;
+    --club-paper: #f3f4f6;
+    --club-white: #ffffff;
+    --club-field-bg: #fafafa;
+    --club-font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --club-radius: 12px;
+    --club-radius-control: 8px;
+    --club-shadow: 0 6px 20px rgba(17, 24, 39, 0.08);
+    --club-shadow-hover: 0 10px 24px rgba(17, 24, 39, 0.14);
+    --club-focus-shadow: 0 0 0 3px rgba(75, 85, 99, 0.2);
+    --bs-body-bg: var(--club-paper);
+    --bs-body-color: var(--club-charcoal);
+    --bs-border-color: var(--club-border);
+    --bs-primary: var(--club-charcoal);
+    --bs-primary-rgb: 31, 41, 55;
+    --bs-secondary: var(--club-gray);
+    --bs-secondary-rgb: 107, 114, 128;
+    --bs-success: var(--club-slate);
+    --bs-success-rgb: 55, 65, 81;
+    --bs-info: var(--club-gray);
+    --bs-info-rgb: 107, 114, 128;
+    --bs-warning: var(--club-gray);
+    --bs-warning-rgb: 107, 114, 128;
+    --bs-danger: var(--club-slate);
+    --bs-danger-rgb: 55, 65, 81;
+    --bs-link-color: var(--club-charcoal);
+    --bs-link-hover-color: var(--club-black);
+}
+
+body,
+body.bg-moderno {
+    background-color: var(--club-paper) !important;
+    color: var(--club-charcoal) !important;
+    font-family: var(--club-font-family);
+}
+
+.header-mr,
+.header-card-mr,
+.bg-dark,
+.text-bg-dark {
+    background-color: var(--club-black) !important;
+    color: var(--club-white) !important;
+}
+
+.card,
+.card-custom,
+.card-tabla,
+.card-seccion,
+.card-perfil,
+.card-formulario,
+.contenedor-login,
+.modal-content,
+.toast {
+    background-color: var(--club-white) !important;
+    color: var(--club-charcoal) !important;
+    border-color: var(--club-border) !important;
+    border-radius: var(--club-radius) !important;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.08) !important;
+}
+
+.modulo-card,
+.card-tabla,
+.card-seccion,
+.card-perfil,
+.card-formulario,
+.contenedor-login {
+    border-top-color: var(--club-slate) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.titulo,
+.titulo-tarjeta,
+.titulo-seccion,
+.modal-title {
+    color: var(--club-black) !important;
+}
+
+.subtitulo-club,
+.subtitulo-tarjeta,
+.enlace-volver,
+a:not(.btn) {
+    color: var(--club-slate) !important;
+}
+
+a:not(.btn):hover {
+    color: var(--club-black) !important;
+}
+
+.descripcion-tarjeta,
+.text-muted {
+    color: var(--club-gray) !important;
+}
+
+.icono-principal {
+    color: var(--club-slate) !important;
+}
+
+.btn-cerrar-sesion {
+    background-color: rgba(107, 114, 128, 0.15) !important;
+    border-color: rgba(209, 213, 219, 0.4) !important;
+    color: var(--club-light) !important;
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: var(--club-slate) !important;
+    border-color: var(--club-gray) !important;
+    color: var(--club-white) !important;
+}
+
+.btn-primary,
+.btn-success,
+.btn-danger,
+.btn-warning,
+.btn-info,
+.btn-primario,
+.btn-azul-principal {
+    background-color: var(--club-charcoal) !important;
+    border-color: var(--club-charcoal) !important;
+    color: var(--club-white) !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-danger:hover,
+.btn-warning:hover,
+.btn-info:hover,
+.btn-primario:hover,
+.btn-azul-principal:hover {
+    background-color: var(--club-black) !important;
+    border-color: var(--club-black) !important;
+    color: var(--club-white) !important;
+}
+
+.btn-secondary {
+    background-color: var(--club-gray) !important;
+    border-color: var(--club-gray) !important;
+    color: var(--club-white) !important;
+}
+
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-danger,
+.btn-outline-warning,
+.btn-outline-info,
+.btn-outline-secondary {
+    border-color: var(--club-slate) !important;
+    color: var(--club-slate) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-success:hover,
+.btn-outline-danger:hover,
+.btn-outline-warning:hover,
+.btn-outline-info:hover,
+.btn-outline-secondary:hover {
+    background-color: var(--club-charcoal) !important;
+    border-color: var(--club-charcoal) !important;
+    color: var(--club-white) !important;
+}
+
+.contenedor-login button[type="submit"] {
+    background-color: var(--club-charcoal) !important;
+    color: var(--club-white) !important;
+}
+
+.contenedor-login button[type="submit"]:hover {
+    background-color: var(--club-black) !important;
+}
+
+.contenedor-login button[type="reset"] {
+    background-color: var(--club-light) !important;
+    color: var(--club-charcoal) !important;
+}
+
+.btn-light,
+.btn-reset {
+    background-color: var(--club-light) !important;
+    border-color: var(--club-light) !important;
+    color: var(--club-charcoal) !important;
+}
+
+.btn-close {
+    filter: grayscale(1);
+}
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--club-charcoal);
+    --bs-table-border-color: var(--club-light);
+    --bs-table-striped-bg: var(--club-paper);
+    --bs-table-striped-color: var(--club-charcoal);
+    --bs-table-hover-bg: var(--club-light);
+    --bs-table-hover-color: var(--club-black);
+}
+
+.table thead th {
+    background-color: var(--club-charcoal) !important;
+    border-color: var(--club-charcoal) !important;
+    color: var(--club-white) !important;
+}
+
+.table tbody td {
+    color: var(--club-charcoal) !important;
+    border-color: var(--club-light) !important;
+}
+
+.form-label,
+label {
+    color: var(--club-slate);
+}
+
+.form-control,
+.form-select,
+input,
+select,
+textarea {
+    background-color: var(--club-field-bg) !important;
+    border-color: var(--club-border) !important;
+    color: var(--club-charcoal) !important;
+}
+
+.form-control,
+.form-select,
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea,
+button:not(.btn-close),
+.btn {
+    border-radius: var(--club-radius-control) !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    background-color: var(--club-white) !important;
+    border-color: var(--club-gray) !important;
+    box-shadow: var(--club-focus-shadow) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--club-gray) !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--club-charcoal);
+}
+
+.bg-primary,
+.text-bg-primary {
+    background-color: var(--club-charcoal) !important;
+    color: var(--club-white) !important;
+}
+
+.bg-success,
+.bg-danger,
+.bg-warning,
+.bg-info,
+.text-bg-success,
+.text-bg-danger,
+.text-bg-warning,
+.text-bg-info {
+    background-color: var(--club-slate) !important;
+    color: var(--club-white) !important;
+}
+
+.text-primary,
+.text-success,
+.text-danger,
+.text-warning,
+.text-info {
+    color: var(--club-slate) !important;
+}
+
+.badge.bg-warning,
+.badge.bg-warning.text-dark {
+    color: var(--club-white) !important;
+}
+
+.alert-primary,
+.alert-secondary,
+.alert-success,
+.alert-danger,
+.alert-warning,
+.alert-info {
+    background-color: var(--club-paper) !important;
+    border-color: var(--club-border) !important;
+    color: var(--club-charcoal) !important;
+}
+
+#mensajeLogin,
+#mensajeRegistro {
+    color: var(--club-slate) !important;
+}
+
+hr {
+    border-color: var(--club-border) !important;
+    opacity: 1;
+}
+
+.progress {
+    background-color: var(--club-light);
+}
+
+.progress-bar {
+    background-color: var(--club-slate) !important;
+}
+
+::selection {
+    background-color: var(--club-slate);
+    color: var(--club-white);
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>CLUB ACERIAS - Registro de Asociados</title>
+    <style>
+        body.bg-moderno {
+            background-color: #F1F5F9;
+            color: #1E293B;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .card-formulario {
+            background-color: #FFFFFF;
+            border: none;
+            border-top: 5px solid #2563EB;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+        }
+
+        .subtitulo-club {
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #2563EB;
+            margin-bottom: 6px;
+        }
+
+        .titulo {
+            color: #0F172A;
+            border-bottom: 2px solid #E2E8F0;
+            padding-bottom: 14px;
+        }
+
+        .form-label {
+            color: #334155;
+            font-size: 0.9rem;
+        }
+
+        .form-control,
+        .form-select {
+            border: 1.5px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 10px 14px;
+            background-color: #F8FAFC;
+            color: #0F172A;
+            transition: all 0.2s ease;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            background-color: #FFFFFF;
+            border-color: #2563EB;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        .form-check-input:checked {
+            background-color: #2563EB;
+            border-color: #2563EB;
+        }
+
+        .btn-primario {
+            background-color: #2563EB;
+            color: #FFFFFF;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            padding: 11px 16px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primario:hover {
+            background-color: #1D4ED8;
+            color: #FFFFFF;
+            transform: translateY(-1px);
+        }
+
+        .btn-secundario {
+            background-color: #E2E8F0;
+            color: #475569;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            padding: 11px 16px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secundario:hover {
+            background-color: #CBD5E1;
+            color: #1E293B;
+        }
+
+        #mensajeRegistro {
+            margin-top: 14px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        #mensajeRegistro:empty {
+            display: none;
+        }
+
+        .enlace-volver {
+            color: #475569;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.2s ease;
+        }
+
+        .enlace-volver:hover {
+            color: #2563EB;
+        }
+    </style>
+    <link rel="stylesheet" href="../assets/css/tema.css?v=20261125-2">
+</head>
+<body class="bg-moderno py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card card-formulario">
+                    <div class="card-body p-4 p-md-5">
+                        <div class="subtitulo-club">Club Acerías · MR Club</div>
+                        <h2 class="text-center mb-4 fw-bold fs-4 titulo">Registro de Asociados</h2>
+
+                        <form id="formRegistroAsociado" action="../Modelos/guardarAsociado.php" method="POST">
+                            <div class="mb-3">
+                                <label for="documento" class="form-label fw-semibold">Documento de Identidad</label>
+                                <input type="number" id="documento" name="documento" class="form-control" required placeholder="Ej: 1058354573">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nombres" class="form-label fw-semibold">Nombres</label>
+                                    <input type="text" id="nombres" name="nombres" class="form-control" required placeholder="Nombres completos">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="apellidos" class="form-label fw-semibold">Apellidos</label>
+                                    <input type="text" id="apellidos" name="apellidos" class="form-control" required placeholder="Apellidos completos">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="fechaNacimiento" class="form-label fw-semibold">Fecha de Nacimiento</label>
+                                <input type="date" id="fechaNacimiento" name="fechaNacimiento" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="direccion" class="form-label fw-semibold">Dirección de Residencia</label>
+                                <input type="text" id="direccion" name="direccionResidencia" class="form-control" required placeholder="Ej: Cra 25 # 11-105">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="telefono" class="form-label fw-semibold">Teléfono</label>
+                                    <input type="tel" id="telefono" name="telefono" class="form-control" required placeholder="Ej: 3225817510">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="ciudad" class="form-label fw-semibold">Ciudad</label>
+                                    <select id="ciudad" name="ciudad" class="form-select" required>
+                                        <option value="">Seleccione una ciudad</option>
+                                        <option>Duitama</option>
+                                        <option>Sogamoso</option>
+                                        <option>Tunja</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correo" class="form-label fw-semibold">Correo Electrónico</label>
+                                <input type="email" id="correo" name="email" class="form-control" required placeholder="correo@ejemplo.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold d-block">Género</label>
+                                <div class="d-flex flex-wrap gap-4 pt-1">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="genero" id="femenino" value="Femenino" required>
+                                        <label class="form-check-label" for="femenino">Femenino</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="genero" id="masculino" value="Masculino">
+                                        <label class="form-check-label" for="masculino">Masculino</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="genero" id="otro" value="Otro">
+                                        <label class="form-check-label" for="otro">Otro</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="clave" class="form-label fw-semibold">Contraseña</label>
+                                    <input type="password" id="clave" name="clave" class="form-control" minlength="8" autocomplete="new-password" required placeholder="Mayúscula, minúscula, número y símbolo">
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="confirmarClave" class="form-label fw-semibold">Confirmar Contraseña</label>
+                                    <input type="password" id="confirmarClave" name="confirmarClave" class="form-control" minlength="8" autocomplete="new-password" required placeholder="Confirme su contraseña">
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-primario flex-grow-1">
+                                    <i class="bi bi-save me-1"></i> Guardar
+                                </button>
+                                <button type="reset" class="btn btn-secundario flex-grow-1">
+                                    <i class="bi bi-eraser me-1"></i> Limpiar
+                                </button>
+                            </div>
+                            <p id="mensajeRegistro" role="status" aria-live="polite"></p>
+                        </form>
+
+                        <div class="mt-4 text-center">
+                            <a href="login.html" class="text-decoration-none enlace-volver">
+                                <i class="bi bi-arrow-left me-1"></i> Volver al inicio de sesión
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Controladores/asociado.js"></script>
+</body>
+</html>

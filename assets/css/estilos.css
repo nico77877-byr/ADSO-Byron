@@ -1,68 +1,107 @@
-*{
+@import url("./tema.css?v=20261125-2");
+
+* {
     margin: 0;
     padding: 0;
-font-family:'segoe ui',Tahoma,Verdana, Geneva, Tahoma, sans-serif ;
+    box-sizing: border-box;
+    font-family: var(--club-font-family);
 }
-body{
-    background-color: rgb(190, 88, 48);
+
+body {
+    background-color: var(--club-paper);
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     padding: 20px;
-}
-h2{
-    color: rgb(210, 30, 69);
-    text-align: center;
-    margin-bottom:20px;
-    font-size: 25px;
-    border-bottom: 2px solid azure;
-    padding-bottom:10px;
-}
-.grupo-input{
-    display: flex;
-    padding: 10px;
-    text-align: center;
-    flex-direction: column;
-    justify-content: center;
-    color: rgb(245, 245, 245);
+    color: var(--club-charcoal);
 }
 
-.gupo-button{
-    display: flex;
-    align-items: center;
-    gap:50px;
-    margin-top: 20px;
-    justify-content: center;
-}
-
-.btn-primary{
-    color: rgb(243, 239, 239);
-    border : 1px solid rgb(0, 0, 0);  
-    border-radius: 5px;
-    font-size: 25px;
-    padding: 10px;
-    background-color: rgba(10, 115, 201, 0.534);
-    cursor: pointer;
-}
-.btn-secondary{
-    color: rgb(211, 197, 197);
-    border : 1px solid rgb(0, 0, 0);  
-    border-radius: 5px;
-    font-size: 25px;
-    padding: 10px;
-    background-color: rgba(255, 30, 0, 0.822);
-    cursor: pointer;
-}
-.Contenedor-Formulario{
-    background-color: rgb(255, 255, 255);
-    padding: 30px ;
-    border-radius:10px ;
-    box-shadow:04px 12px rgba(143, 30, 15, 0.822) ;
-    width:400px ;
+.contenedor-formulario {
+    background-color: var(--club-white);
+    padding: 35px;
+    border-radius: var(--club-radius);
+    box-shadow: var(--club-shadow);
+    border-top: 5px solid var(--club-slate);
+    width: 100%;
     max-width: 500px;
 }
-button[type= "submit"]{
-    background-color: rgb(12, 55, 196);
-    color: aliceblue;
+
+h2 {
+    color: var(--club-black);
+    margin-bottom: 24px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 2px solid var(--club-light);
+    padding-bottom: 12px;
+}
+
+.grupo-input {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--club-slate);
+}
+
+input, select {
+    padding: 11px 14px;
+    border: 1.5px solid var(--club-border);
+    border-radius: var(--club-radius-control);
+    font-size: 15px;
+    color: var(--club-charcoal);
+    background-color: var(--club-field-bg);
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+input:focus, select:focus {
+    background-color: var(--club-white);
+    border-color: var(--club-gray);
+    box-shadow: var(--club-focus-shadow);
+}
+
+.grupo-botones {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: var(--club-radius-control);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:first-child {
+    background-color: var(--club-light);
+    color: var(--club-charcoal);
+}
+
+button:first-child:hover {
+    background-color: var(--club-border);
+    color: var(--club-black);
+}
+
+button:last-child,
+button[type="submit"] {
+    background-color: var(--club-charcoal);
+    color: var(--club-white);
+}
+
+button:last-child:hover,
+button[type="submit"]:hover {
+    background-color: var(--club-black);
+    transform: translateY(-1px);
 }
