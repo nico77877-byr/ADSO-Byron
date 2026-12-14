@@ -1,0 +1,94 @@
+@import url("./tema.css?v=20261125-2");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--club-font-family);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: 20px;
+    background-color: var(--club-paper);
+    color: var(--club-charcoal);
+}
+
+.login-card,
+.aaaaa {
+    width: 420px;
+    max-width: 100%;
+    background: var(--club-white);
+    color: var(--club-charcoal);
+    padding: 40px 30px;
+    border-radius: var(--club-radius);
+    border-top: 5px solid var(--club-slate);
+    box-shadow: var(--club-shadow);
+}
+
+.login-card h2,
+.aaaaa h2 {
+    font-size: 28px;
+    text-align: center; 
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.login-card .user, 
+.aaaaa .user,
+.login-card .password, 
+.aaaaa .password {
+    width: 100%;
+    height: 50px;
+    margin: 20px 0;
+}
+
+.login-card input,
+.aaaaa input {
+    width: 100%;
+    height: 100%;
+    background: var(--club-field-bg);
+    border: 2px solid var(--club-border);
+    outline: none;
+    border-radius: var(--club-radius-control);
+    padding: 0 20px;
+    color: var(--club-charcoal);
+    font-size: 15px;
+}
+
+.login-card input::placeholder,
+.aaaaa input::placeholder {
+    color: var(--club-gray);
+}
+
+.login-card input:focus,
+.aaaaa input:focus {
+    border-color: var(--club-gray);
+}
+
+/* Estilo para los botones */
+.login-card .btn,
+.aaaaa .btn {
+    width: 100%;
+    height: 45px;
+    background: var(--club-charcoal);
+    border: none;
+    outline: none;
+    border-radius: var(--club-radius-control);
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--club-white);
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.login-card .btn:hover,
+.aaaaa .btn:hover {
+    background: var(--club-black);
+    transform: translateY(-2px);
+}

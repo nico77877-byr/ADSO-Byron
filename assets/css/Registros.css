@@ -1,0 +1,286 @@
+@import url("./tema.css?v=20261125-2");
+
+* {
+    box-sizing: border-box;
+    font-family: var(--club-font-family);
+}
+
+body {
+    background-color: var(--club-paper);
+    min-height: 100vh;
+    color: var(--club-charcoal);
+    padding-bottom: 40px;
+}
+
+.top-navbar {
+    background: var(--club-black);
+    color: var(--club-white);
+    padding: 14px 28px;
+    box-shadow: var(--club-shadow);
+}
+
+.top-navbar .brand-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-nav-back {
+    background: var(--club-slate);
+    color: var(--club-white);
+    border: 1px solid var(--club-gray);
+    padding: 6px 14px;
+    border-radius: var(--club-radius-control);
+    font-size: 0.88rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-nav-back:hover {
+    background: var(--club-white);
+    color: var(--club-black);
+    transform: translateY(-2px);
+    box-shadow: var(--club-shadow);
+}
+
+.form-card {
+    background: var(--club-white);
+    border-radius: var(--club-radius);
+    border: 1px solid var(--club-border);
+    box-shadow: var(--club-shadow);
+    padding: 32px 36px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-header {
+    border-bottom: 2px solid var(--club-light);
+    padding-bottom: 18px;
+    margin-bottom: 26px;
+}
+
+.form-header .header-icon-box {
+    width: 58px;
+    height: 58px;
+    background: var(--club-slate);
+    color: var(--club-white);
+    border-radius: var(--club-radius-control);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    box-shadow: var(--club-shadow);
+}
+
+.form-header h2 {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--club-black);
+    margin: 0;
+}
+
+.form-header p {
+    font-size: 0.92rem;
+    color: var(--club-gray);
+    margin: 4px 0 0 0;
+}
+
+.section-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--club-slate);
+    margin: 22px 0 14px 0;
+    padding-bottom: 6px;
+    border-bottom: 2px dashed var(--club-border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Controles de formulario */
+.form-label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--club-slate);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-control,
+.form-select {
+    border: 1.5px solid var(--club-border);
+    border-radius: var(--club-radius-control);
+    padding: 10px 14px;
+    font-size: 0.93rem;
+    color: var(--club-charcoal);
+    background-color: var(--club-field-bg);
+    transition: all 0.25s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--club-gray);
+    box-shadow: var(--club-focus-shadow);
+    background-color: var(--club-white);
+}
+
+.input-group-text {
+    background-color: var(--club-paper);
+    border: 1.5px solid var(--club-border);
+    border-right: none;
+    color: var(--club-charcoal);
+    font-weight: 600;
+    border-radius: var(--club-radius-control) 0 0 var(--club-radius-control);
+}
+
+.input-group .form-control {
+    border-left: none;
+}
+
+.input-group .form-control:focus {
+    border-left: 1.5px solid var(--club-gray);
+}
+
+.custom-radio-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: var(--club-paper);
+    padding: 10px 14px;
+    border-radius: var(--club-radius-control);
+    border: 1px solid var(--club-border);
+}
+
+.custom-radio-group .form-check-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: var(--club-charcoal);
+    border-color: var(--club-charcoal);
+}
+
+.info-summary-box {
+    background: var(--club-paper);
+    border: 1.5px solid var(--club-border);
+    border-radius: var(--club-radius);
+    padding: 18px 22px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.info-summary-box .summary-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--club-black);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-summary-box .summary-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--club-slate);
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 2px solid var(--club-light);
+    padding-top: 22px;
+    margin-top: 26px;
+    flex-wrap: wrap;
+}
+
+.btn-club-primary {
+    background: var(--club-charcoal);
+    color: var(--club-white);
+    border: none;
+    border-radius: var(--club-radius-control);
+    padding: 11px 26px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: var(--club-shadow);
+    transition: all 0.25s ease;
+}
+.btn-club-primary:hover {
+    background: var(--club-black);
+    color: var(--club-white);
+    transform: translateY(-2px);
+    box-shadow: var(--club-shadow-hover);
+}
+
+.btn-club-secondary {
+    background: var(--club-white);
+    color: var(--club-charcoal);
+    border: 1.5px solid var(--club-slate);
+    border-radius: var(--club-radius-control);
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+}
+
+.btn-club-secondary:hover {
+    background: var(--club-paper);
+    color: var(--club-black);
+    transform: translateY(-2px);
+}
+
+.btn-club-light {
+    background: var(--club-light);
+    color: var(--club-charcoal);
+    border: 1px solid var(--club-border);
+    border-radius: var(--club-radius-control);
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.btn-club-light:hover {
+    background: var(--club-border);
+    color: var(--club-black);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-card {
+        padding: 22px 18px;
+    }
+    .form-header h2 {
+        font-size: 1.35rem;
+    }
+    .form-actions {
+        justify-content: stretch;
+    }
+    .form-actions .btn {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+}

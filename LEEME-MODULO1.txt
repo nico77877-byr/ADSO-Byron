@@ -1,0 +1,11 @@
+MR Club - Modulo 1 (Config y Auth) aplicado
+
+NUEVOS:      Config/api.php, Modelos/verificarSesion.php, Controladores/utilidades.js
+REEMPLAZADOS: Config/conexion.php, Modelos/iniciarSesion.php, Modelos/cerrarSesion.php,
+              Controladores/login.js
+MODIFICADOS: assets/css/tema.css (bloque de notificaciones al final),
+             Vista/login.html (carga utilidades.js),
+             Vista/*.html (?v= de tema.css actualizado a 20261213-1)
+
+Prueba: inicia sesion y abre Modelos/verificarSesion.php -> {"success":true,"rol":...}
+Nota: los .php no se ejecutaron en el entorno de revision (sin PHP); los .js si se probaron.

@@ -1,0 +1,41 @@
+@import url("./tema.css?v=20261125-2");
+
+body {
+    background-color: var(--club-paper);
+    color: var(--club-charcoal);
+    font-family: var(--club-font-family);
+    min-height: 100vh;
+}
+
+.icono-nl1 {
+    font-size: 3rem;
+    color: var(--club-slate);
+}
+
+.header-mr {
+    background-color: var(--club-black);
+    color: var(--club-white);
+    padding: 20px 30px;
+}
+
+.modulo-card {
+    border-top: 4px solid var(--club-slate);
+    border-radius: var(--club-radius);
+    transition: 0.3s;
+    cursor: pointer;
+    height: 100%;
+    background-color: var(--club-white);
+}
+
+.modulo-card.asociado {
+    border-top-color: var(--club-gray);
+}
+
+.modulo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--club-shadow-hover) !important;
+}
+
+.text-club-secondary {
+    color: var(--club-slate);
+}
