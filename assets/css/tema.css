@@ -325,3 +325,79 @@ hr {
     background-color: var(--club-slate);
     color: var(--club-white);
 }
+
+/* ===== Notificaciones (generadas por Controladores/utilidades.js) ===== */
+.notificaciones-club {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: min(360px, calc(100vw - 2rem));
+    pointer-events: none;
+}
+
+.notificacion-club {
+    pointer-events: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    background: var(--club-white);
+    color: var(--club-charcoal);
+    border: 1px solid var(--club-border);
+    border-left: 4px solid var(--club-slate);
+    border-radius: var(--club-radius-control);
+    box-shadow: var(--club-shadow-hover);
+    animation: notificacion-entrada 0.18s ease-out;
+}
+
+.notificacion-error { border-left-color: var(--club-black); }
+.notificacion-info { border-left-color: var(--club-gray); }
+
+.notificacion-icono {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    background: var(--club-slate);
+    color: var(--club-white);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.notificacion-error .notificacion-icono { background: var(--club-black); }
+.notificacion-info .notificacion-icono { background: var(--club-gray); }
+
+.notificacion-texto {
+    flex: 1 1 auto;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.notificacion-cerrar {
+    flex: 0 0 auto;
+    border: 0;
+    padding: 0 0.15rem;
+    background: transparent !important;
+    color: var(--club-gray) !important;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.notificacion-cerrar:hover { color: var(--club-black) !important; }
+
+@keyframes notificacion-entrada {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .notificacion-club { animation: none; }
+}

@@ -1,38 +1,32 @@
-const formLogin = document.getElementById('formLogin'); 
-formLogin.addEventListener('submit', async function (e) {
-    e.preventDefault();
+const formLogin = document.getElementById('formLogin');
+const mensajeLogin = document.getElementById('mensajeLogin');
+
+formLogin.addEventListener('reset', () => {
+    mensajeLogin.textContent = '';
+});
+
+formLogin.addEventListener('submit', async (evento) => {
+    evento.preventDefault();
 
     const boton = formLogin.querySelector('button[type="submit"]');
-    const mensaje = document.getElementById('mensajeLogin');
-    
+    const datos = Object.fromEntries(new FormData(formLogin).entries());
+    datos.email = String(datos.email ?? '').trim();
+
+    mensajeLogin.textContent = '';
     boton.disabled = true;
-    
+
     try {
-        const respuesta = await fetch(formLogin.action, {
-            method: 'POST',
-            headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify(Object.fromEntries(new FormData(formLogin).entries())),
-        });
-        
-        const resultado = await respuesta.json();
+        const resultado = await llamarApi(
+            formLogin.getAttribute('action'),
+            'POST',
+            datos,
+            { redirigirSiNoAutorizado: false }
+        );
 
-        if(!resultado.success) {
-            mensaje.textContent = "No fue posible iniciar sesión. Verifica tus credenciales.";
-            boton.disabled = false;
-            return;
-        }
-        localStorage.clear();
-
-        localStorage.setItem('logeado', true);
-        localStorage.setItem('rol', resultado.rol);
-        localStorage.setItem('nombre', resultado.nombre);
-
-        window.location.href = `../Vista/dashboard.html?v=${Date.now()}`;
-
-    } catch(error) {
-        console.error('Error al iniciar sesión:', error);
-        mensaje.textContent = "Ocurrió un error al iniciar sesión. Intenta nuevamente.";
-    } finally {
+        guardarSesionLocal(resultado);
+        window.location.href = `${RUTA_DASHBOARD}?v=${Date.now()}`;
+    } catch (error) {
+        mensajeLogin.textContent = error.message;
         boton.disabled = false;
     }
 });
